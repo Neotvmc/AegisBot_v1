@@ -1,0 +1,24 @@
+{
+  "1": {
+    "id": 1,
+    "applicantId": "491632220698@c.us",
+    "name": "Acer",
+    "age": "12",
+    "reason": "Langeweile",
+    "words": "nett",
+    "createdAt": 1767280199109,
+    "status": "closed",
+    "closedAt": 1767283107589
+  },
+  "2": {
+    "id": 2,
+    "applicantId": "4915906214146@c.us",
+    "name": "test",
+    "age": "test",
+    "reason": "test",
+    "words": "test",
+    "createdAt": 1767282604985,
+    "status": "closed",
+    "closedAt": 1767283026582
+  }
+}

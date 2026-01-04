@@ -1,0 +1,179 @@
+{
+  "users": {
+    "4915906214146@c.us": {
+      "balance": 428,
+      "daily_last": 1766570166,
+      "inventory": [
+        {
+          "id": "potion_small",
+          "name": "Kleiner Trank"
+        }
+      ],
+      "job": "janitor",
+      "work_last": 1767086532
+    },
+    "164403227979839@lid": {
+      "balance": 18,
+      "daily_last": 0,
+      "inventory": []
+    },
+    "undefined": {
+      "balance": 0,
+      "inventory": [],
+      "job": "4915906214146@c.us"
+    },
+    "4915751826807@c.us": {
+      "balance": 0,
+      "daily_last": 0,
+      "work_last": 0,
+      "inventory": [],
+      "job": null,
+      "house": null
+    },
+    "4367764694963@c.us": {
+      "balance": 263,
+      "daily_last": 1766652023,
+      "work_last": 1766654818,
+      "inventory": [],
+      "job": "coder",
+      "house": null
+    },
+    "491776160526@c.us": {
+      "balance": 0,
+      "daily_last": 0,
+      "work_last": 0,
+      "inventory": [],
+      "job": null,
+      "house": null
+    },
+    "447311775080@c.us": {
+      "balance": 158,
+      "daily_last": 1767174238,
+      "work_last": 0,
+      "inventory": [],
+      "job": null,
+      "house": null
+    }
+  },
+  "transactions": [
+    {
+      "id": 1766568412832,
+      "from_id": "4915906214146@c.us",
+      "to_id": "164403227979839@lid",
+      "amount": 20,
+      "tax": 2,
+      "reason": "pay",
+      "created_at": 1766568412
+    }
+  ],
+  "shop_items": [
+    {
+      "id": "potion_small",
+      "name": "Kleiner Trank",
+      "price": 50,
+      "description": "Heilt 10 HP (demo item)",
+      "stock": 99
+    },
+    {
+      "id": "potion_big",
+      "name": "Großer Trank",
+      "price": 200,
+      "description": "Heilt 50 HP",
+      "stock": 50
+    },
+    {
+      "id": "house_blue",
+      "name": "Kleines Haus",
+      "price": 1000,
+      "description": "Ein kleines Haus",
+      "stock": 10
+    },
+    {
+      "id": "potion_super",
+      "name": "Mega Trank",
+      "price": 500,
+      "description": "Heilt 200 HP",
+      "stock": 10
+    },
+    {
+      "id": "lucky_charm",
+      "name": "Glücksbringer",
+      "price": 150,
+      "description": "Erhöht leicht das Glück bei Spielen",
+      "stock": 30
+    },
+    {
+      "id": "backpack",
+      "name": "Rucksack",
+      "price": 300,
+      "description": "Erhöht das Inventar (kosmetisch)",
+      "stock": 20
+    },
+    {
+      "id": "ticket_lotto",
+      "name": "Lottoschein",
+      "price": 10,
+      "description": "Ein Lottoschein für die nächste Ziehung",
+      "stock": null
+    },
+    {
+      "id": "house_tiny",
+      "name": "Tiny House",
+      "price": 800,
+      "description": "Kompaktes Tiny House",
+      "stock": 5
+    },
+    {
+      "id": "house_small",
+      "name": "Starter Haus",
+      "price": 1500,
+      "description": "Gutes Starter-Haus",
+      "stock": 5
+    },
+    {
+      "id": "house_medium",
+      "name": "Mittelgroßes Haus",
+      "price": 5000,
+      "description": "Familienhaus",
+      "stock": 3
+    },
+    {
+      "id": "house_villa",
+      "name": "Villa",
+      "price": 20000,
+      "description": "Luxuriöse Villa",
+      "stock": 2
+    },
+    {
+      "id": "house_mansion",
+      "name": "Mansion",
+      "price": 75000,
+      "description": "Prunkvolle Residenz",
+      "stock": 1
+    }
+  ],
+  "jobs": [
+    {
+      "id": "janitor",
+      "name": "Hausmeister",
+      "pay_min": 20,
+      "pay_max": 50,
+      "description": "Saubere Arbeiten und kleine Aufgaben"
+    },
+    {
+      "id": "driver",
+      "name": "Fahrer",
+      "pay_min": 50,
+      "pay_max": 120,
+      "description": "Fährst Leute oder Lieferungen"
+    },
+    {
+      "id": "coder",
+      "name": "Programmierer",
+      "pay_min": 200,
+      "pay_max": 400,
+      "description": "Schreibe Code und Automatisierungen"
+    }
+  ],
+  "lotto_tickets": []
+}

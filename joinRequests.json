@@ -1,0 +1,74 @@
+[
+  {
+    "id": 9519,
+    "groupLink": "https://chat.whatsapp.com/CTyxddjn31z3bWzgDSG5wl",
+    "requestedBy": "4915174203668@c.us",
+    "requestedByName": "🏳️‍⚧️Lia🏳️‍🌈",
+    "createdAt": "2026-01-03T14:26:43.914Z",
+    "status": "pending"
+  },
+  {
+    "id": 8169,
+    "groupLink": "allow",
+    "requestedBy": "4915174203668@c.us",
+    "requestedByName": "🏳️‍⚧️Lia🏳️‍🌈",
+    "createdAt": "2026-01-03T14:27:38.856Z",
+    "status": "pending"
+  },
+  {
+    "id": 2564,
+    "groupLink": "https://chat.whatsapp.com/CTyxddjn31z3bWzgDSG5wl",
+    "requestedBy": "4915174203668@c.us",
+    "requestedByName": "🏳️‍⚧️Lia🏳️‍🌈",
+    "createdAt": "2026-01-03T14:51:29.561Z",
+    "status": "approved",
+    "approvedBy": "4915174203668@c.us",
+    "approvedAt": "2026-01-03T14:52:38.150Z"
+  },
+  {
+    "id": 7236,
+    "groupLink": "https://chat.whatsapp.com/K9eQ2qQRlR9GfiG75XEDWO",
+    "requestedBy": "4915174203668@c.us",
+    "requestedByName": "🏳️‍⚧️Lia🏳️‍🌈",
+    "createdAt": "2026-01-03T14:56:50.470Z",
+    "status": "pending"
+  },
+  {
+    "id": 6323,
+    "groupLink": "https://chat.whatsapp.com/KRj9cHeBcTRFxu16Hf1xJs",
+    "requestedBy": "4915174203668@c.us",
+    "requestedByName": "🏳️‍⚧️Lia🏳️‍🌈",
+    "createdAt": "2026-01-03T15:12:31.316Z",
+    "status": "pending"
+  },
+  {
+    "id": 3524,
+    "groupLink": "https://chat.whatsapp.com/Hk3WRQYlFmv3wdsWBG0FlX",
+    "requestedBy": "4915174203668@c.us",
+    "requestedByName": "🏳️‍⚧️Lia🏳️‍🌈",
+    "createdAt": "2026-01-03T15:13:54.710Z",
+    "status": "denied",
+    "deniedBy": "4915174203668@c.us",
+    "deniedAt": "2026-01-03T15:14:34.325Z"
+  },
+  {
+    "id": 7656,
+    "groupLink": "https://chat.whatsapp.com/EjcmxolpMdYBWPy4fHEbhl",
+    "requestedBy": "4915174203668@c.us",
+    "requestedByName": "🏳️‍⚧️Lia🏳️‍🌈",
+    "createdAt": "2026-01-03T16:38:24.027Z",
+    "status": "approved",
+    "approvedBy": "4915174203668@c.us",
+    "approvedAt": "2026-01-03T16:38:58.547Z"
+  },
+  {
+    "id": 3730,
+    "groupLink": "https://chat.whatsapp.com/GXyOh2TZsMG2OngStcnBnS",
+    "requestedBy": "4915174203668@c.us",
+    "requestedByName": "🏳️‍⚧️Lia🏳️‍🌈",
+    "createdAt": "2026-01-03T16:41:43.182Z",
+    "status": "approved",
+    "approvedBy": "4915174203668@c.us",
+    "approvedAt": "2026-01-03T16:42:24.313Z"
+  }
+]

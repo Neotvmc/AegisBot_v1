@@ -1,0 +1,36 @@
+{
+  "prefix": "/",
+  "owner": "4915174203668@c.us",
+  "requireMentionInGroup": true,
+  "groupPrefixes": {
+    "120363423649822867@g.us": "$",
+    "120363422991996092@g.us": "."
+  },
+  "groupAutospam": {
+    "120363403935288724@g.us": false,
+    "120363423649822867@g.us": false,
+    "120363422991996092@g.us": false,
+    "120363404485787196@g.us": false
+  },
+  "botBanned": [],
+  "coOwner": [
+    "4367764694963@c.us",
+    "4915906214146@c.us"
+  ],
+  "moderators": [],
+  "trialModerators": [
+    "447311775080@c.us"
+  ],
+  "premiumUsers": [
+    "447311775080@c.us",
+    "4367764694963@c.us",
+    "4915906214146@c.us",
+    "4915174203668@c.us"
+  ],
+  "joinRequestGroup": "120363422991996092@g.us",
+  "groupWelcomeMessages": {
+    "120363423649822867@g.us": "set Hey, willkommen in der Bots gruppe!"
+  },
+  "groupGoodbyeMessages": {},
+  "groupRules": {}
+}
